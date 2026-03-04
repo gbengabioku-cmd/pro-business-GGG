@@ -1,0 +1,62 @@
+# NovaTech Website Deployment Commands
+
+Since you have Git installed and are logged into GitHub, here are the exact commands to deploy your website:
+
+## Step 1: Create GitHub Repository (Do this in your browser first)
+1. Go to github.com
+2. Click "+" → "New repository"
+3. Name: NovaTech
+4. Description: "NovaTech business website"
+5. Make it Public
+6. Check "Add a README file"
+7. Click "Create repository"
+
+## Step 2: Run These Commands in PowerShell/CMD
+
+Replace YOUR_USERNAME with your actual GitHub username:
+
+```bash
+# Add remote origin (replace YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/NovaTech.git
+
+# Set main branch and push to GitHub
+git branch -M main
+git push -u origin main
+```
+
+## Step 3: Enable GitHub Pages
+
+1. Go to your repository: https://github.com/YOUR_USERNAME/NovaTech
+2. Click "Settings" tab
+3. Scroll down to "Pages" section
+4. Under "Source", select "Deploy from a branch"
+5. Choose "main" branch and "/ (root)" folder
+6. Click "Save"
+
+## Step 4: Your Website is Live!
+
+Your website will be available at:
+https://YOUR_USERNAME.github.io/NovaTech
+
+## Step 5: View on Mobile
+
+1. Copy your GitHub Pages URL
+2. Open it in any phone browser
+3. Your website will automatically adapt to the phone screen
+4. Share this URL with anyone!
+
+## Example with a username:
+
+If your GitHub username is "johnsmith", the commands would be:
+
+```bash
+git remote add origin https://github.com/johnsmith/NovaTech.git
+git branch -M main
+git push -u origin main
+```
+
+## Need Help?
+
+- Check if you're in the right directory (should contain index.html, about.html, style.css)
+- Make sure you replaced YOUR_USERNAME with your actual GitHub username
+- Your website files are ready - just need to upload them to GitHub!
